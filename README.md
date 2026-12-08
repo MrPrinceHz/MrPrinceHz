@@ -20,7 +20,7 @@ I own the AI lifecycle end to end: Engineerure, data engineering, parameter-effi
 
 - 🔭 **Currently:** architecting and developing agentic AI workflows and enterprise GenAI platforms.
 - 🧠 **Core expertise:** LLM fine-tuning (LoRA, PEFT, SFT), RAG, NL-to-SQL, and multi-agent orchestration.
-- 🚗 **Domain:** automotive AI, including personalization, propensity modeling, next-best-action, and recommendation systems.
+- 🚗 **Domain:** Agentic AI, including personalization, propensity modeling, next-best-action, and recommendation systems.
 - 💻 **Stack:** Python, FastAPI, PostgreSQL (JSONB), SQL, Azure, and Docker.
 - 🤝 **Open to:** collaborating on open-source LLM and agentic AI projects.
 - 📫 **Reach me at** [**prince.hazarika2003@gmail.com**](mailto:prince.hazarika2003@gmail.com)
