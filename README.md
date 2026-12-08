@@ -1,4 +1,6 @@
-# Hi 👋, I'm Prince Hazarika
+
+
+\<h1 align="center">Hi 👋, I'm Prince Hazarika\</h1>
 
 \<h3 align="center">AI/ML Solution Architect | Generative AI | LLMs | AI Agents\</h3>
 
@@ -31,7 +33,7 @@ I work on enterprise AI solutions, particularly in the automotive domain, combin
 
 Designing and developing AI-powered solutions for enterprise applications, with a focus on automotive customer engagement, personalization, and intelligent automation.
 
-Key areas of work:
+**Key areas of work:**
 
 - Architecting and developing AI agents for personalization, propensity analysis, competitor intelligence, and next-best-action recommendations.
 - Building LLM-powered applications for customer engagement, campaign generation, and intelligent conversational experiences.
@@ -76,11 +78,46 @@ An LLM-powered solution that converts natural-language questions into SQL querie
 
 ### Programming & Backend
 
-\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="40" height="40" alt="Python"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg)" width="40" height="40" alt="FastAPI"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" width="40" height="40" alt="PostgreSQL"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" width="40" height="40" alt="MySQL"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" width="40" height="40" alt="Linux"/> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="40" height="40" alt="Python"/>
+&#x20; \</a>
+&#x20; \<a href="[https://fastapi.tiangolo.com/](https://fastapi.tiangolo.com/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg)" width="40" height="40" alt="FastAPI"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" width="40" height="40" alt="PostgreSQL"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" width="40" height="40" alt="MySQL"/>
+&#x20; \</a>
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linux.org/](https://www.linux.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" width="40" height="40" alt="Linux"/>
+&#x20; \</a>
+\</p>
 
 ### AI / Machine Learning
 
-\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg)" width="40" height="40" alt="PyTorch"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg)" width="40" height="40" alt="TensorFlow"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg)" width="40" height="40" alt="Scikit-learn"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg)" width="40" height="40" alt="OpenCV"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="40" height="40" alt="Pandas"/> \</p>
+\<p align="left">
+&#x20; \<a href="[https://pytorch.org/](https://pytorch.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg)" width="40" height="40" alt="PyTorch"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.tensorflow.org/](https://www.tensorflow.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg)" width="40" height="40" alt="TensorFlow"/>
+&#x20; \</a>
+&#x20; \<a href="[https://scikit-learn.org/](https://scikit-learn.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg)" width="40" height="40" alt="Scikit-learn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://opencv.org/](https://opencv.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg)" width="40" height="40" alt="OpenCV"/>
+&#x20; \</a>
+&#x20; \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">
+&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="40" height="40" alt="Pandas"/>
+&#x20; \</a>
+\</p>
 
 ### Generative AI & LLM Engineering
 
@@ -102,12 +139,12 @@ An LLM-powered solution that converts natural-language questions into SQL querie
 
 ## GitHub Statistics
 
-\<p>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mrprincehz&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=mrprincehz\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Stats"/>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=MrPrinceHz&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=MrPrinceHz\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Stats"/>
 \</p>
 
-\<p>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs?username=mrprincehz&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs?username=mrprincehz\&show_icons=true\&locale=en\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs?username=MrPrinceHz&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs?username=MrPrinceHz\&show_icons=true\&locale=en\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/>
 \</p>
 
 \<p align="center">
